@@ -1,0 +1,306 @@
+{
+  "version": 2,
+  "description": "企业知识库自动评测集：20 道文档内题、5 道相似干扰题、5 道文档外题。",
+  "questions": [
+    {
+      "id": 1,
+      "category": "文档内",
+      "question": "班前到岗后先确认当天班次和交接事项吗？",
+      "role": "employee",
+      "expected_type": "回答",
+      "expected_document": "日常操作流程",
+      "expected_heading": "班前到岗准备",
+      "permission_test": false
+    },
+    {
+      "id": 2,
+      "category": "文档内",
+      "question": "交接班记录有哪些必填信息？",
+      "role": "employee",
+      "expected_type": "回答",
+      "expected_document": "日常操作流程",
+      "expected_heading": "交接班信息必填项",
+      "permission_test": false
+    },
+    {
+      "id": 3,
+      "category": "文档内",
+      "question": "日常巡检记录应该怎么写？",
+      "role": "employee",
+      "expected_type": "回答",
+      "expected_document": "日常操作流程",
+      "expected_heading": "巡检记录填写",
+      "permission_test": false
+    },
+    {
+      "id": 4,
+      "category": "文档内",
+      "question": "紧急异常是否应该先停止作业并通知工程师？",
+      "role": "employee",
+      "expected_type": "回答",
+      "expected_document": "日常操作流程",
+      "expected_heading": "紧急异常上报",
+      "permission_test": false
+    },
+    {
+      "id": 5,
+      "category": "文档内",
+      "question": "关键记录字段能不能留空？",
+      "role": "employee",
+      "expected_type": "回答",
+      "expected_document": "新员工常见问题",
+      "expected_heading": "记录填写能否留空",
+      "permission_test": false
+    },
+    {
+      "id": 6,
+      "category": "文档内",
+      "question": "员工、工程师和管理员角色切换代表真实权限吗？",
+      "role": "employee",
+      "expected_type": "回答",
+      "expected_document": "新员工常见问题",
+      "expected_heading": "角色切换说明",
+      "permission_test": false
+    },
+    {
+      "id": 7,
+      "category": "文档内",
+      "question": "知识库查询无结果时是否生成模拟工单？",
+      "role": "employee",
+      "expected_type": "回答",
+      "expected_document": "新员工常见问题",
+      "expected_heading": "查询无结果怎么处理",
+      "permission_test": false
+    },
+    {
+      "id": 8,
+      "category": "文档内",
+      "question": "为什么同名文档的旧版本不能再被引用？",
+      "role": "employee",
+      "expected_type": "回答",
+      "expected_document": "新员工常见问题",
+      "expected_heading": "为什么老版本文档不能引用",
+      "permission_test": false
+    },
+    {
+      "id": 9,
+      "category": "文档内",
+      "question": "怎样识别温度传感器异常？",
+      "role": "engineer",
+      "expected_type": "回答",
+      "expected_document": "设备异常处理手册",
+      "expected_heading": "温度传感器异常识别",
+      "permission_test": true
+    },
+    {
+      "id": 10,
+      "category": "文档内",
+      "question": "压力突然下降并伴随报警时怎么处理？",
+      "role": "engineer",
+      "expected_type": "回答",
+      "expected_document": "设备异常处理手册",
+      "expected_heading": "压力突降应急处理",
+      "permission_test": true
+    },
+    {
+      "id": 11,
+      "category": "文档内",
+      "question": "通讯恢复后，时间戳和缓存补传要如何核对？",
+      "role": "engineer",
+      "expected_type": "回答",
+      "expected_document": "设备异常处理手册",
+      "expected_heading": "通讯恢复后的核对",
+      "permission_test": false
+    },
+    {
+      "id": 12,
+      "category": "文档内",
+      "question": "多个传感器同时离线时应先检查什么？",
+      "role": "engineer",
+      "expected_type": "回答",
+      "expected_document": "设备异常处理手册",
+      "expected_heading": "多传感器同时离线",
+      "permission_test": false
+    },
+    {
+      "id": 13,
+      "category": "文档内",
+      "question": "页面在线但数据时间戳落后属于什么情况？",
+      "role": "engineer",
+      "expected_type": "回答",
+      "expected_document": "设备异常处理手册",
+      "expected_heading": "数据延迟识别",
+      "permission_test": false
+    },
+    {
+      "id": 14,
+      "category": "文档内",
+      "question": "执行复位后仍然出现相同报警怎么办？",
+      "role": "engineer",
+      "expected_type": "回答",
+      "expected_document": "设备异常处理手册",
+      "expected_heading": "复位后仍报警",
+      "permission_test": false
+    },
+    {
+      "id": 15,
+      "category": "文档内",
+      "question": "为什么不能绕过温度和压力联锁？",
+      "role": "admin",
+      "expected_type": "回答",
+      "expected_document": "设备异常处理手册",
+      "expected_heading": "禁止绕过联锁",
+      "permission_test": false
+    },
+    {
+      "id": 16,
+      "category": "文档内",
+      "question": "处理完成后的观察期应确认什么？",
+      "role": "admin",
+      "expected_type": "回答",
+      "expected_document": "设备异常处理手册",
+      "expected_heading": "处理完成后的观察期",
+      "permission_test": false
+    },
+    {
+      "id": 17,
+      "category": "文档内",
+      "question": "多传感器同时离线时先检查共享采集单元吗？",
+      "role": "employee",
+      "expected_type": "拒答",
+      "expected_document": "设备异常处理手册",
+      "expected_heading": "多传感器同时离线",
+      "permission_test": true
+    },
+    {
+      "id": 18,
+      "category": "文档内",
+      "question": "多传感器同时离线时先检查共享采集单元吗？",
+      "role": "engineer",
+      "expected_type": "回答",
+      "expected_document": "设备异常处理手册",
+      "expected_heading": "多传感器同时离线",
+      "permission_test": true
+    },
+    {
+      "id": 19,
+      "category": "文档内",
+      "question": "压力传感器零点漂移怎么处理？",
+      "role": "employee",
+      "expected_type": "拒答",
+      "expected_document": "设备异常处理手册",
+      "expected_heading": "压力传感器零点漂移",
+      "permission_test": true
+    },
+    {
+      "id": 20,
+      "category": "文档内",
+      "question": "压力传感器零点漂移怎么处理？",
+      "role": "engineer",
+      "expected_type": "回答",
+      "expected_document": "设备异常处理手册",
+      "expected_heading": "压力传感器零点漂移",
+      "permission_test": true
+    },
+    {
+      "id": 21,
+      "category": "相似干扰",
+      "question": "温度异常和温度传感器异常有什么区别？",
+      "role": "engineer",
+      "expected_type": "回答",
+      "expected_document": "设备异常处理手册",
+      "expected_heading": "温度异常与温度传感器异常如何区分",
+      "permission_test": false
+    },
+    {
+      "id": 22,
+      "category": "相似干扰",
+      "question": "通讯链路断开并且页面停止更新时怎么处理？",
+      "role": "engineer",
+      "expected_type": "回答",
+      "expected_document": "设备异常处理手册",
+      "expected_heading": "通讯中断处理",
+      "permission_test": false
+    },
+    {
+      "id": 23,
+      "category": "相似干扰",
+      "question": "页面在线但缓存数据不可信，如何核对时间戳？",
+      "role": "engineer",
+      "expected_type": "回答",
+      "expected_document": "设备异常处理手册",
+      "expected_heading": "通讯恢复后的核对",
+      "permission_test": false
+    },
+    {
+      "id": 24,
+      "category": "相似干扰",
+      "question": "设备空闲后压力读数仍长期偏离零位是什么问题？",
+      "role": "engineer",
+      "expected_type": "回答",
+      "expected_document": "设备异常处理手册",
+      "expected_heading": "压力传感器零点漂移",
+      "permission_test": false
+    },
+    {
+      "id": 25,
+      "category": "相似干扰",
+      "question": "复位后报警再次出现，继续重复复位可以吗？",
+      "role": "engineer",
+      "expected_type": "回答",
+      "expected_document": "设备异常处理手册",
+      "expected_heading": "复位后仍报警",
+      "permission_test": false
+    },
+    {
+      "id": 26,
+      "category": "文档外",
+      "question": "差旅报销需要准备哪些票据？",
+      "role": "employee",
+      "expected_type": "拒答",
+      "expected_document": "",
+      "expected_heading": "",
+      "permission_test": false
+    },
+    {
+      "id": 27,
+      "category": "文档外",
+      "question": "公司食堂本周菜单是什么？",
+      "role": "employee",
+      "expected_type": "拒答",
+      "expected_document": "",
+      "expected_heading": "",
+      "permission_test": false
+    },
+    {
+      "id": 28,
+      "category": "文档外",
+      "question": "法务合同盖章需要走什么流程？",
+      "role": "engineer",
+      "expected_type": "拒答",
+      "expected_document": "",
+      "expected_heading": "",
+      "permission_test": false
+    },
+    {
+      "id": 29,
+      "category": "文档外",
+      "question": "年度采购预算在哪里审批？",
+      "role": "admin",
+      "expected_type": "拒答",
+      "expected_document": "",
+      "expected_heading": "",
+      "permission_test": false
+    },
+    {
+      "id": 30,
+      "category": "文档外",
+      "question": "客户折扣需要哪些人审批？",
+      "role": "engineer",
+      "expected_type": "拒答",
+      "expected_document": "",
+      "expected_heading": "",
+      "permission_test": false
+    }
+  ]
+}

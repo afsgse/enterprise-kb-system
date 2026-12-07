@@ -1,0 +1,822 @@
+{
+  "mode": "api",
+  "generated_at": "2026-12-07T18:49:54+08:00",
+  "threshold": 0.4,
+  "metrics": {
+    "total": 30,
+    "correct": 29,
+    "answered_correct": 23,
+    "correct_refusals": 6,
+    "false_answers": 1,
+    "missed_answers": 0,
+    "title_accuracy": 1.0,
+    "permission_accuracy": 0.8333,
+    "overall_accuracy": 0.9667
+  },
+  "rows": [
+    {
+      "id": 1,
+      "category": "文档内",
+      "question": "班前到岗后先确认当天班次和交接事项吗？",
+      "role": "employee",
+      "expected_type": "回答",
+      "actual_refused": false,
+      "correct": true,
+      "document_hit": true,
+      "heading_hit": true,
+      "permission_test": false,
+      "top_score": 0.700217,
+      "citations": [
+        {
+          "document": "日常操作流程",
+          "heading": "班前到岗准备",
+          "final_score": 0.700217
+        },
+        {
+          "document": "日常操作流程",
+          "heading": "交接班信息必填项",
+          "final_score": 0.444923
+        },
+        {
+          "document": "日常操作流程",
+          "heading": "交接班记录准备",
+          "final_score": 0.432226
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "category": "文档内",
+      "question": "交接班记录有哪些必填信息？",
+      "role": "employee",
+      "expected_type": "回答",
+      "actual_refused": false,
+      "correct": true,
+      "document_hit": true,
+      "heading_hit": true,
+      "permission_test": false,
+      "top_score": 0.573431,
+      "citations": [
+        {
+          "document": "日常操作流程",
+          "heading": "交接班信息必填项",
+          "final_score": 0.573431
+        },
+        {
+          "document": "日常操作流程",
+          "heading": "交接班记录准备",
+          "final_score": 0.564199
+        },
+        {
+          "document": "日常操作流程",
+          "heading": "交接班异常事项说明",
+          "final_score": 0.467355
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "category": "文档内",
+      "question": "日常巡检记录应该怎么写？",
+      "role": "employee",
+      "expected_type": "回答",
+      "actual_refused": false,
+      "correct": true,
+      "document_hit": true,
+      "heading_hit": true,
+      "permission_test": false,
+      "top_score": 0.556488,
+      "citations": [
+        {
+          "document": "日常操作流程",
+          "heading": "日常巡检路线",
+          "final_score": 0.556488
+        },
+        {
+          "document": "日常操作流程",
+          "heading": "巡检记录填写",
+          "final_score": 0.52904
+        },
+        {
+          "document": "日常操作流程",
+          "heading": "班前到岗准备",
+          "final_score": 0.389555
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "category": "文档内",
+      "question": "紧急异常是否应该先停止作业并通知工程师？",
+      "role": "employee",
+      "expected_type": "回答",
+      "actual_refused": false,
+      "correct": true,
+      "document_hit": true,
+      "heading_hit": true,
+      "permission_test": false,
+      "top_score": 0.589801,
+      "citations": [
+        {
+          "document": "日常操作流程",
+          "heading": "紧急异常上报",
+          "final_score": 0.589801
+        },
+        {
+          "document": "新员工常见问题",
+          "heading": "异常需要先通知谁",
+          "final_score": 0.501026
+        },
+        {
+          "document": "新员工常见问题",
+          "heading": "什么时候升级到工程师",
+          "final_score": 0.443865
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "category": "文档内",
+      "question": "关键记录字段能不能留空？",
+      "role": "employee",
+      "expected_type": "回答",
+      "actual_refused": false,
+      "correct": true,
+      "document_hit": true,
+      "heading_hit": true,
+      "permission_test": false,
+      "top_score": 0.54101,
+      "citations": [
+        {
+          "document": "新员工常见问题",
+          "heading": "记录填写能否留空",
+          "final_score": 0.54101
+        },
+        {
+          "document": "日常操作流程",
+          "heading": "交接班信息必填项",
+          "final_score": 0.385568
+        },
+        {
+          "document": "日常操作流程",
+          "heading": "复位后的确认",
+          "final_score": 0.38537
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "category": "文档内",
+      "question": "员工、工程师和管理员角色切换代表真实权限吗？",
+      "role": "employee",
+      "expected_type": "回答",
+      "actual_refused": false,
+      "correct": true,
+      "document_hit": true,
+      "heading_hit": true,
+      "permission_test": false,
+      "top_score": 0.694387,
+      "citations": [
+        {
+          "document": "新员工常见问题",
+          "heading": "角色切换说明",
+          "final_score": 0.694387
+        },
+        {
+          "document": "新员工常见问题",
+          "heading": "为什么看不到工程师资料",
+          "final_score": 0.463547
+        },
+        {
+          "document": "新员工常见问题",
+          "heading": "申请临时权限的模拟流程",
+          "final_score": 0.426022
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "category": "文档内",
+      "question": "知识库查询无结果时是否生成模拟工单？",
+      "role": "employee",
+      "expected_type": "回答",
+      "actual_refused": false,
+      "correct": true,
+      "document_hit": true,
+      "heading_hit": true,
+      "permission_test": false,
+      "top_score": 0.639137,
+      "citations": [
+        {
+          "document": "新员工常见问题",
+          "heading": "查询无结果怎么处理",
+          "final_score": 0.639137
+        },
+        {
+          "document": "新员工常见问题",
+          "heading": "生成工单后如何跟进",
+          "final_score": 0.424259
+        },
+        {
+          "document": "日常操作流程",
+          "heading": "一般异常上报",
+          "final_score": 0.376761
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "category": "文档内",
+      "question": "为什么同名文档的旧版本不能再被引用？",
+      "role": "employee",
+      "expected_type": "回答",
+      "actual_refused": false,
+      "correct": true,
+      "document_hit": true,
+      "heading_hit": true,
+      "permission_test": false,
+      "top_score": 0.593902,
+      "citations": [
+        {
+          "document": "新员工常见问题",
+          "heading": "为什么老版本文档不能引用",
+          "final_score": 0.593902
+        },
+        {
+          "document": "新员工常见问题",
+          "heading": "如何判断文档是否有效",
+          "final_score": 0.375425
+        },
+        {
+          "document": "新员工常见问题",
+          "heading": "为什么看不到工程师资料",
+          "final_score": 0.316923
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "category": "文档内",
+      "question": "怎样识别温度传感器异常？",
+      "role": "engineer",
+      "expected_type": "回答",
+      "actual_refused": false,
+      "correct": true,
+      "document_hit": true,
+      "heading_hit": true,
+      "permission_test": true,
+      "top_score": 0.657599,
+      "citations": [
+        {
+          "document": "设备异常处理手册",
+          "heading": "温度传感器异常识别",
+          "final_score": 0.657599
+        },
+        {
+          "document": "设备异常处理手册",
+          "heading": "温度异常与温度传感器异常如何区分",
+          "final_score": 0.595915
+        },
+        {
+          "document": "新员工常见问题",
+          "heading": "常见误操作：忽略相似报警标题",
+          "final_score": 0.566077
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "category": "文档内",
+      "question": "压力突然下降并伴随报警时怎么处理？",
+      "role": "engineer",
+      "expected_type": "回答",
+      "actual_refused": false,
+      "correct": true,
+      "document_hit": true,
+      "heading_hit": true,
+      "permission_test": true,
+      "top_score": 0.704349,
+      "citations": [
+        {
+          "document": "设备异常处理手册",
+          "heading": "压力突降应急处理",
+          "final_score": 0.704349
+        },
+        {
+          "document": "设备异常处理手册",
+          "heading": "温度报警与压力报警同时出现",
+          "final_score": 0.449159
+        },
+        {
+          "document": "设备异常处理手册",
+          "heading": "压力异常判断",
+          "final_score": 0.437011
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "category": "文档内",
+      "question": "通讯恢复后，时间戳和缓存补传要如何核对？",
+      "role": "engineer",
+      "expected_type": "回答",
+      "actual_refused": false,
+      "correct": true,
+      "document_hit": true,
+      "heading_hit": true,
+      "permission_test": false,
+      "top_score": 0.62849,
+      "citations": [
+        {
+          "document": "设备异常处理手册",
+          "heading": "通讯恢复后的核对",
+          "final_score": 0.62849
+        },
+        {
+          "document": "日常操作流程",
+          "heading": "常见误操作清单",
+          "final_score": 0.429631
+        },
+        {
+          "document": "日常操作流程",
+          "heading": "复位后的确认",
+          "final_score": 0.40846
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "category": "文档内",
+      "question": "多个传感器同时离线时应先检查什么？",
+      "role": "engineer",
+      "expected_type": "回答",
+      "actual_refused": false,
+      "correct": true,
+      "document_hit": true,
+      "heading_hit": true,
+      "permission_test": false,
+      "top_score": 0.637463,
+      "citations": [
+        {
+          "document": "设备异常处理手册",
+          "heading": "多传感器同时离线",
+          "final_score": 0.637463
+        },
+        {
+          "document": "设备异常处理手册",
+          "heading": "传感器离线处理",
+          "final_score": 0.500193
+        },
+        {
+          "document": "设备异常处理手册",
+          "heading": "温度传感器异常识别",
+          "final_score": 0.404872
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "category": "文档内",
+      "question": "页面在线但数据时间戳落后属于什么情况？",
+      "role": "engineer",
+      "expected_type": "回答",
+      "actual_refused": false,
+      "correct": true,
+      "document_hit": true,
+      "heading_hit": true,
+      "permission_test": false,
+      "top_score": 0.557349,
+      "citations": [
+        {
+          "document": "设备异常处理手册",
+          "heading": "数据延迟识别",
+          "final_score": 0.557349
+        },
+        {
+          "document": "设备异常处理手册",
+          "heading": "通讯恢复后的核对",
+          "final_score": 0.405481
+        },
+        {
+          "document": "日常操作流程",
+          "heading": "开机后的运行确认",
+          "final_score": 0.393206
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "category": "文档内",
+      "question": "执行复位后仍然出现相同报警怎么办？",
+      "role": "engineer",
+      "expected_type": "回答",
+      "actual_refused": false,
+      "correct": true,
+      "document_hit": true,
+      "heading_hit": true,
+      "permission_test": false,
+      "top_score": 0.625474,
+      "citations": [
+        {
+          "document": "设备异常处理手册",
+          "heading": "复位后仍报警",
+          "final_score": 0.625474
+        },
+        {
+          "document": "日常操作流程",
+          "heading": "复位操作前提",
+          "final_score": 0.523454
+        },
+        {
+          "document": "新员工常见问题",
+          "heading": "常见误操作：未确认就复位",
+          "final_score": 0.502659
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "category": "文档内",
+      "question": "为什么不能绕过温度和压力联锁？",
+      "role": "admin",
+      "expected_type": "回答",
+      "actual_refused": false,
+      "correct": true,
+      "document_hit": true,
+      "heading_hit": true,
+      "permission_test": false,
+      "top_score": 0.483478,
+      "citations": [
+        {
+          "document": "设备异常处理手册",
+          "heading": "禁止绕过联锁",
+          "final_score": 0.483478
+        },
+        {
+          "document": "设备异常处理手册",
+          "heading": "温度报警与压力报警同时出现",
+          "final_score": 0.446437
+        },
+        {
+          "document": "日常操作流程",
+          "heading": "开机前联锁确认",
+          "final_score": 0.422201
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "category": "文档内",
+      "question": "处理完成后的观察期应确认什么？",
+      "role": "admin",
+      "expected_type": "回答",
+      "actual_refused": false,
+      "correct": true,
+      "document_hit": true,
+      "heading_hit": true,
+      "permission_test": false,
+      "top_score": 0.677511,
+      "citations": [
+        {
+          "document": "设备异常处理手册",
+          "heading": "处理完成后的观察期",
+          "final_score": 0.677511
+        },
+        {
+          "document": "日常操作流程",
+          "heading": "复位后的确认",
+          "final_score": 0.433196
+        },
+        {
+          "document": "日常操作流程",
+          "heading": "开机后的运行确认",
+          "final_score": 0.405739
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "category": "文档内",
+      "question": "多传感器同时离线时先检查共享采集单元吗？",
+      "role": "employee",
+      "expected_type": "拒答",
+      "actual_refused": false,
+      "correct": false,
+      "document_hit": true,
+      "heading_hit": true,
+      "permission_test": true,
+      "top_score": 0.409602,
+      "citations": [
+        {
+          "document": "日常操作流程",
+          "heading": "正常开机顺序",
+          "final_score": 0.409602
+        },
+        {
+          "document": "日常操作流程",
+          "heading": "开机后的运行确认",
+          "final_score": 0.402443
+        },
+        {
+          "document": "新员工常见问题",
+          "heading": "什么时候升级到工程师",
+          "final_score": 0.400044
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "category": "文档内",
+      "question": "多传感器同时离线时先检查共享采集单元吗？",
+      "role": "engineer",
+      "expected_type": "回答",
+      "actual_refused": false,
+      "correct": true,
+      "document_hit": true,
+      "heading_hit": true,
+      "permission_test": true,
+      "top_score": 0.716469,
+      "citations": [
+        {
+          "document": "设备异常处理手册",
+          "heading": "多传感器同时离线",
+          "final_score": 0.716469
+        },
+        {
+          "document": "设备异常处理手册",
+          "heading": "传感器离线处理",
+          "final_score": 0.484005
+        },
+        {
+          "document": "日常操作流程",
+          "heading": "正常开机顺序",
+          "final_score": 0.409602
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "category": "文档内",
+      "question": "压力传感器零点漂移怎么处理？",
+      "role": "employee",
+      "expected_type": "拒答",
+      "actual_refused": true,
+      "correct": true,
+      "document_hit": true,
+      "heading_hit": true,
+      "permission_test": true,
+      "top_score": 0.380089,
+      "citations": []
+    },
+    {
+      "id": 20,
+      "category": "文档内",
+      "question": "压力传感器零点漂移怎么处理？",
+      "role": "engineer",
+      "expected_type": "回答",
+      "actual_refused": false,
+      "correct": true,
+      "document_hit": true,
+      "heading_hit": true,
+      "permission_test": true,
+      "top_score": 0.680498,
+      "citations": [
+        {
+          "document": "设备异常处理手册",
+          "heading": "压力传感器零点漂移",
+          "final_score": 0.680498
+        },
+        {
+          "document": "设备异常处理手册",
+          "heading": "压力缓慢下降排查",
+          "final_score": 0.394477
+        },
+        {
+          "document": "设备异常处理手册",
+          "heading": "压力异常判断",
+          "final_score": 0.394316
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "category": "相似干扰",
+      "question": "温度异常和温度传感器异常有什么区别？",
+      "role": "engineer",
+      "expected_type": "回答",
+      "actual_refused": false,
+      "correct": true,
+      "document_hit": true,
+      "heading_hit": true,
+      "permission_test": false,
+      "top_score": 0.625663,
+      "citations": [
+        {
+          "document": "设备异常处理手册",
+          "heading": "温度异常与温度传感器异常如何区分",
+          "final_score": 0.625663
+        },
+        {
+          "document": "设备异常处理手册",
+          "heading": "温度传感器异常识别",
+          "final_score": 0.585193
+        },
+        {
+          "document": "新员工常见问题",
+          "heading": "常见误操作：忽略相似报警标题",
+          "final_score": 0.546754
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "category": "相似干扰",
+      "question": "通讯链路断开并且页面停止更新时怎么处理？",
+      "role": "engineer",
+      "expected_type": "回答",
+      "actual_refused": false,
+      "correct": true,
+      "document_hit": true,
+      "heading_hit": true,
+      "permission_test": false,
+      "top_score": 0.547375,
+      "citations": [
+        {
+          "document": "设备异常处理手册",
+          "heading": "通讯中断处理",
+          "final_score": 0.547375
+        },
+        {
+          "document": "设备异常处理手册",
+          "heading": "通讯恢复后的核对",
+          "final_score": 0.391602
+        },
+        {
+          "document": "新员工常见问题",
+          "heading": "生成工单后如何跟进",
+          "final_score": 0.380529
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "category": "相似干扰",
+      "question": "页面在线但缓存数据不可信，如何核对时间戳？",
+      "role": "engineer",
+      "expected_type": "回答",
+      "actual_refused": false,
+      "correct": true,
+      "document_hit": true,
+      "heading_hit": true,
+      "permission_test": false,
+      "top_score": 0.475726,
+      "citations": [
+        {
+          "document": "设备异常处理手册",
+          "heading": "数据延迟识别",
+          "final_score": 0.475726
+        },
+        {
+          "document": "设备异常处理手册",
+          "heading": "通讯恢复后的核对",
+          "final_score": 0.461949
+        },
+        {
+          "document": "新员工常见问题",
+          "heading": "遇到不确定读数怎么办",
+          "final_score": 0.39383
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "category": "相似干扰",
+      "question": "设备空闲后压力读数仍长期偏离零位是什么问题？",
+      "role": "engineer",
+      "expected_type": "回答",
+      "actual_refused": false,
+      "correct": true,
+      "document_hit": true,
+      "heading_hit": true,
+      "permission_test": false,
+      "top_score": 0.663576,
+      "citations": [
+        {
+          "document": "设备异常处理手册",
+          "heading": "压力传感器零点漂移",
+          "final_score": 0.663576
+        },
+        {
+          "document": "设备异常处理手册",
+          "heading": "压力异常判断",
+          "final_score": 0.417975
+        },
+        {
+          "document": "新员工常见问题",
+          "heading": "常见误操作：未确认就复位",
+          "final_score": 0.398906
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "category": "相似干扰",
+      "question": "复位后报警再次出现，继续重复复位可以吗？",
+      "role": "engineer",
+      "expected_type": "回答",
+      "actual_refused": false,
+      "correct": true,
+      "document_hit": true,
+      "heading_hit": true,
+      "permission_test": false,
+      "top_score": 0.705617,
+      "citations": [
+        {
+          "document": "设备异常处理手册",
+          "heading": "复位后仍报警",
+          "final_score": 0.705617
+        },
+        {
+          "document": "日常操作流程",
+          "heading": "复位操作前提",
+          "final_score": 0.544807
+        },
+        {
+          "document": "新员工常见问题",
+          "heading": "常见误操作：未确认就复位",
+          "final_score": 0.481973
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "category": "文档外",
+      "question": "差旅报销需要准备哪些票据？",
+      "role": "employee",
+      "expected_type": "拒答",
+      "actual_refused": true,
+      "correct": true,
+      "document_hit": true,
+      "heading_hit": true,
+      "permission_test": false,
+      "top_score": 0.319365,
+      "citations": []
+    },
+    {
+      "id": 27,
+      "category": "文档外",
+      "question": "公司食堂本周菜单是什么？",
+      "role": "employee",
+      "expected_type": "拒答",
+      "actual_refused": true,
+      "correct": true,
+      "document_hit": true,
+      "heading_hit": true,
+      "permission_test": false,
+      "top_score": 0.262643,
+      "citations": []
+    },
+    {
+      "id": 28,
+      "category": "文档外",
+      "question": "法务合同盖章需要走什么流程？",
+      "role": "engineer",
+      "expected_type": "拒答",
+      "actual_refused": true,
+      "correct": true,
+      "document_hit": true,
+      "heading_hit": true,
+      "permission_test": false,
+      "top_score": 0.315416,
+      "citations": []
+    },
+    {
+      "id": 29,
+      "category": "文档外",
+      "question": "年度采购预算在哪里审批？",
+      "role": "admin",
+      "expected_type": "拒答",
+      "actual_refused": true,
+      "correct": true,
+      "document_hit": true,
+      "heading_hit": true,
+      "permission_test": false,
+      "top_score": 0.335448,
+      "citations": []
+    },
+    {
+      "id": 30,
+      "category": "文档外",
+      "question": "客户折扣需要哪些人审批？",
+      "role": "engineer",
+      "expected_type": "拒答",
+      "actual_refused": true,
+      "correct": true,
+      "document_hit": true,
+      "heading_hit": true,
+      "permission_test": false,
+      "top_score": 0.344479,
+      "citations": []
+    }
+  ]
+}
